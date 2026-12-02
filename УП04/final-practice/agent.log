@@ -1,0 +1,31 @@
+INFO:httpx:HTTP Request: POST https://ngw.devices.sberbank.ru:9443/api/v2/oauth "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.giga.chat/v2/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.giga.chat/v2/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Успех: search
+INFO:httpx:HTTP Request: POST https://api.giga.chat/v2/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Успех: trip_balance
+INFO:httpx:HTTP Request: POST https://api.giga.chat/v2/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Успех: trip_balance
+INFO:httpx:HTTP Request: POST https://ngw.devices.sberbank.ru:9443/api/v2/oauth "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://ngw.devices.sberbank.ru:9443/api/v2/oauth "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.giga.chat/v2/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO:httpx:HTTP Request: POST https://api.giga.chat/v2/chat/completions "HTTP/1.1 200 OK"
+WARNING:gigachat.api.utils:Rate limit exceeded (429)
+ERROR:root:Сбой: RateLimitError
+INFO:httpx:HTTP Request: POST https://api.giga.chat/v2/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.giga.chat/v2/chat/completions "HTTP/1.1 429 Too Many Requests"
+WARNING:gigachat.api.utils:Rate limit exceeded (429)
+ERROR:root:Сбой: RateLimitError
+INFO:root:Успех: trip_balance
+INFO:httpx:HTTP Request: POST https://api.giga.chat/v2/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Успех: search
+INFO:httpx:HTTP Request: POST https://api.giga.chat/v2/chat/completions "HTTP/1.1 200 OK"
+ERROR:root:Сбой: ValueError
+INFO:httpx:HTTP Request: POST https://ngw.devices.sberbank.ru:9443/api/v2/oauth "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.giga.chat/v2/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.giga.chat/v2/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Успех: search
+INFO:httpx:HTTP Request: POST https://api.giga.chat/v2/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Успех: trip_balance
+INFO РЈСЃРїРµС…: search
+INFO РЈСЃРїРµС…: trip_balance
