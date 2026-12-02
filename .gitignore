@@ -1,3 +1,4 @@
+# Local configuration and generated files
 .env
 .env.*
 !.env.example
