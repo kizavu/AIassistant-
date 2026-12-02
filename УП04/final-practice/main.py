@@ -9,7 +9,7 @@ from gigachat import GigaChat
 from tools import run_agent
 
 ROOT = Path(__file__).resolve().parent
-DEFAULT_MODEL = "Gigachat-2"
+DEFAULT_MODEL = "GigaChat-3-Lightning"
 LOGGER = logging.getLogger("aiassistant")
 
 
