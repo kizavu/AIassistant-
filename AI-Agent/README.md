@@ -62,3 +62,20 @@ sudo docker run -it --name my-ai-run --env-file .env my-ai-agent:1.0
 ```bash
 sudo docker start -ai my-ai-run
 ```
+
+## Запуск через Docker Compose
+
+Из каталога агента подготовь локальный `.env` по шаблону `.env.example`.
+Проверь конфигурацию без вывода переменных окружения, собери образ и
+запусти интерактивный сеанс:
+
+```bash
+sudo docker compose config --quiet
+sudo docker compose build
+sudo docker compose run --rm agent
+```
+
+Команда `выход` завершает сеанс. Повтори `sudo docker compose run --rm agent`,
+чтобы начать новый диалог. Одноразовый контейнер удаляется автоматически,
+а образ остаётся. После работы сеть проекта можно удалить командой
+`sudo docker compose down`.
