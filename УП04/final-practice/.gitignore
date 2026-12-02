@@ -1,7 +1,0 @@
-knowledge_base.db*
-agent.log
-.env
-.env.*
-!.env.example
-__pycache__/
-.venv*/

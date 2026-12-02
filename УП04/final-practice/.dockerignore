@@ -1,9 +1,0 @@
-knowledge_base.db*
-*.log
-.env
-.env.*
-__pycache__/
-.venv*/
-.git
-*.key
-*.pem
